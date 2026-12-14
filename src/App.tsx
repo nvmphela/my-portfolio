@@ -6,6 +6,7 @@ import Projects from './sections/Projects';
 import Contacts from './sections/Contacts';
 import Footer from './components/Footer';
 import Education from './sections/Education';
+import Certifications from './sections/Certifications';
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
         <Hero />
         <About />
         <Skills />
+        <Certifications/>
         <Projects/>
         <Education/>
         <Contacts/>

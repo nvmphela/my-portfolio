@@ -21,8 +21,9 @@ const Navbar = () => {
         <a href="#home" onClick={closeMenu}>Home</a>
         <a href="#about" onClick={closeMenu}>About</a>
         <a href="#skills" onClick={closeMenu}>Skills</a>
-        <a href="#education" onClick={closeMenu}>Education</a>
+        <a href="#certifications" onClick={closeMenu}>Certifications</a>
         <a href="#projects" onClick={closeMenu}>Projects</a>
+        <a href="#education" onClick={closeMenu}>Education</a>
         <a href="#contact" onClick={closeMenu}>Contact</a>
       </nav>
 

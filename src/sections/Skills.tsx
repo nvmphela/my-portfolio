@@ -7,7 +7,6 @@ import {
   SiJavascript,
   SiTypescript,
   SiSupabase,
-  SiGit,
   SiGithub,
   SiVercel,
   SiMysql,
@@ -58,7 +57,6 @@ const skillGroups = [
     skills: [
       { name: 'Supabase', icon: SiSupabase },
       { name: 'SQL', icon: SiMysql },
-      { name: 'Git', icon: SiGit },
       { name: 'GitHub', icon: SiGithub },
       { name: 'Vercel', icon: SiVercel },
       { name: 'Database Management', icon: Database },
