@@ -1,0 +1,265 @@
+.hero-section {
+  position: relative;
+  width: calc(100% - 10px);
+  min-height: 580px;
+  margin: 45px 5px 0;
+  padding: 65px clamp(28px, 5vw, 85px);
+
+  display: flex;
+  align-items: center;
+
+  overflow: hidden;
+  isolation: isolate;
+
+  border: 1px solid var(--border);
+  border-radius: 24px;
+
+  background: linear-gradient(
+    120deg,
+    rgba(65, 35, 68, 0.58),
+    rgba(26, 15, 34, 0.82)
+  );
+}
+
+/* Large decorative initials */
+.hero-watermark {
+  position: absolute;
+  right: -20px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  font-family: var(--font-heading);
+  font-size: clamp(220px, 35vw, 470px);
+  font-weight: 700;
+  letter-spacing: -35px;
+  line-height: 1;
+
+  color: rgba(202, 151, 194, 0.045);
+
+  pointer-events: none;
+  user-select: none;
+  z-index: -1;
+}
+
+/* Hero content */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 720px;
+}
+
+/* Availability badge */
+.hero-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 9px 15px;
+  margin-bottom: 42px;
+
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  background: rgba(190, 130, 175, 0.07);
+
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #b78ab1;
+  box-shadow: 0 0 10px rgba(183, 138, 177, 0.7);
+}
+
+/* Introductory text */
+.hero-eyebrow {
+  margin-bottom: 15px;
+
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 4px;
+}
+
+/* Main heading */
+.hero-content h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(48px, 6vw, 80px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -4px;
+}
+
+.hero-content h1 span {
+  display: block;
+  color: var(--primary-light);
+}
+
+/* Professional title */
+.hero-content h2 {
+  margin-top: 22px;
+
+  font-family: var(--font-heading);
+  font-size: clamp(17px, 2vw, 23px);
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.hero-content h2 span {
+  color: var(--primary);
+}
+
+/* Description */
+.hero-description {
+  max-width: 550px;
+  margin-top: 20px;
+
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* Hero buttons */
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.hero-primary-btn,
+.hero-secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 14px 23px;
+  border-radius: 9px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  transition: all 0.25s ease;
+}
+
+.hero-primary-btn {
+  background: var(--primary);
+  color: #1b101b;
+  border: 1px solid var(--primary);
+}
+
+.hero-primary-btn:hover {
+  background: var(--primary-light);
+  border-color: var(--primary-light);
+  transform: translateY(-3px);
+}
+
+.hero-secondary-btn {
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+}
+
+.hero-secondary-btn:hover {
+  background: var(--surface-hover);
+  border-color: var(--primary);
+}
+
+/* Scroll indicator */
+.hero-scroll {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-top: 60px;
+
+  color: var(--text-muted);
+  font-size: 12px;
+  transition: color 0.25s ease;
+}
+
+.hero-scroll:hover {
+  color: var(--primary-light);
+}
+
+/* Side label */
+.hero-side-label {
+  position: absolute;
+  right: 25px;
+  bottom: 35px;
+
+  writing-mode: vertical-rl;
+
+  color: var(--text-muted);
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 580px;
+    margin: 25px 16px 0;
+    width: calc(100% - 32px);
+    padding: 55px 30px;
+  }
+
+  .hero-watermark {
+    right: -15px;
+    font-size: 250px;
+    letter-spacing: -20px;
+  }
+
+  .hero-status {
+    margin-bottom: 35px;
+  }
+
+  .hero-content h1 {
+    letter-spacing: -2px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-scroll {
+    margin-top: 45px;
+  }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+  .hero-section {
+    min-height: 570px;
+    padding: 45px 22px;
+    border-radius: 18px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(42px, 11vw, 52px);
+  }
+
+  .hero-content h2 {
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .hero-buttons {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .hero-primary-btn,
+  .hero-secondary-btn {
+    padding: 13px 16px;
+    font-size: 12px;
+  }
+
+  .hero-side-label {
+    right: 12px;
+    bottom: 20px;
+  }
+}

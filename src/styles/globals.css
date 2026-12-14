@@ -1,0 +1,102 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+:root {
+  /* Background colours */
+  --background: #100b16;
+  --background-secondary: #18101f;
+
+  /* Surface colours */
+  --surface: rgba(40, 25, 47, 0.65);
+  --surface-hover: rgba(57, 35, 65, 0.75);
+
+  /* Accent colours */
+  --primary: #c58ba9;
+  --primary-light: #e1b2c9;
+  --accent: #a77bc2;
+
+  /* Text colours */
+  --text-primary: #f4edf5;
+  --text-secondary: #b5a6b9;
+  --text-muted: #85768b;
+
+  /* Borders */
+  --border: rgba(210, 165, 200, 0.16);
+
+  /* Typography */
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(105, 48, 111, 0.25),
+      transparent 55%
+    ),
+    radial-gradient(
+      ellipse at 90% 80%,
+      rgba(91, 35, 76, 0.16),
+      transparent 45%
+    ),
+    var(--background);
+}
+
+/* Consistent form typography */
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Subtle background grid */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+
+  background-image:
+    linear-gradient(rgba(205, 160, 205, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(205, 160, 205, 0.035) 1px, transparent 1px);
+
+  background-size: 45px 45px;
+
+  mask-image: radial-gradient(ellipse at center, black 20%, transparent 85%);
+}
+
+/* Application container */
+#root {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  min-height: 100vh;
+}

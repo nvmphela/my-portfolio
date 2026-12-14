@@ -1,0 +1,197 @@
+.navbar {
+  width: 100%;
+  padding: 26px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(16, 11, 22, 0.65);
+  position: relative;
+  z-index: 10;
+}
+
+/* Brand */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  white-space: nowrap;
+}
+
+.brand-mark {
+  font-family: var(--font-heading);
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--primary-light);
+  letter-spacing: -1.2px;
+}
+
+.brand-name {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+/* Navigation */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+.navbar-links a {
+  position: relative;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: color 0.25s ease;
+}
+
+.navbar-links a:hover,
+.navbar-links a.active {
+  color: var(--primary-light);
+}
+
+.navbar-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -7px;
+  width: 0;
+  height: 1px;
+  background: var(--primary-light);
+  transition: width 0.25s ease;
+}
+
+.navbar-links a:hover::after,
+.navbar-links a.active::after {
+  width: 100%;
+}
+
+/* Social links */
+.navbar-socials {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+}
+
+.navbar-socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 600;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.navbar-socials a:hover {
+  color: var(--primary-light);
+  transform: translateY(-2px);
+}
+
+/* Hamburger button - hidden on desktop */
+.navbar-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 7px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--primary-light);
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+  .navbar {
+    padding: 24px 4%;
+    gap: 20px;
+  }
+
+  .navbar-links {
+    gap: 22px;
+  }
+
+  .brand-name {
+    font-size: 12px;
+  }
+}
+
+/* Mobile navigation */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 20px 22px;
+    flex-wrap: wrap;
+  }
+
+  .navbar-socials {
+    margin-left: auto;
+    gap: 15px;
+  }
+
+  .navbar-toggle {
+    display: flex;
+  }
+
+  .navbar-links {
+    display: none;
+    order: 4;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 0;
+    padding: 12px 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .navbar-links.open {
+    display: flex;
+  }
+
+  .navbar-links a {
+    padding: 13px 5px;
+    font-size: 13px;
+  }
+
+  .navbar-links a::after {
+    display: none;
+  }
+
+  .navbar-links a:hover {
+    padding-left: 12px;
+  }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+  .navbar {
+    padding: 18px 16px;
+    gap: 10px;
+  }
+
+  .brand-mark {
+    font-size: 19px;
+  }
+
+  .brand-name {
+    font-size: 11px;
+  }
+
+  .navbar-socials {
+    gap: 11px;
+  }
+
+  .navbar-socials a {
+    font-size: 12px;
+  }
+}
+
+/* Very small screens */
+@media (max-width: 360px) {
+  .brand-name {
+    display: none;
+  }
+}
