@@ -81,15 +81,20 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  width: 36px;
+  height: 36px;
   color: var(--text-secondary);
-  font-size: 13px;
-  font-weight: 600;
-  transition: color 0.25s ease, transform 0.25s ease;
+  font-size: 19px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  transition: all 0.3s ease;
 }
 
 .navbar-socials a:hover {
   color: var(--primary-light);
-  transform: translateY(-2px);
+  border-color: var(--primary);
+  background: var(--surface-hover);
+  transform: translateY(-3px);
 }
 
 /* Hamburger button - hidden on desktop */

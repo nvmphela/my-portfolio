@@ -1,43 +1,67 @@
+
+import {
+  SiReact,
+  SiNextdotjs,
+  SiHtml5,
+  SiCss,
+  SiJavascript,
+  SiTypescript,
+  SiSupabase,
+  SiGit,
+  SiGithub,
+  SiVercel,
+  SiMysql,
+} from 'react-icons/si';
+
+import {
+  Coffee,
+  Database,
+  Palette,
+  Search,
+  FileSearch,
+  Workflow,
+  LayoutDashboard,
+} from 'lucide-react';
+
 import './Skills.css';
 
 const skillGroups = [
   {
     title: 'Frontend Development',
     skills: [
-      'React.js',
-      'Next.js',
-      'HTML',
-      'CSS',
-      'Responsive Design',
+      { name: 'React.js', icon: SiReact },
+      { name: 'Next.js', icon: SiNextdotjs },
+      { name: 'HTML', icon: SiHtml5 },
+      { name: 'CSS', icon: SiCss, },
     ],
   },
   {
     title: 'Programming Languages',
     skills: [
-      'Java',
-      'JavaScript',
-      'TypeScript',
+      { name: 'Java', icon: Coffee },
+      { name: 'JavaScript', icon: SiJavascript },
+      { name: 'TypeScript', icon: SiTypescript },
     ],
   },
   {
     title: 'Systems Analysis & Design',
     skills: [
-      'Requirements Analysis',
-      'Business Analysis',
-      'System Analysis',
-      'Software Design',
-      'UI/UX Design',
-      'User Research',
+      { name: 'Requirements Analysis', icon: FileSearch },
+      { name: 'Business Analysis', icon: Search },
+      { name: 'System Analysis', icon: Workflow },
+      { name: 'Software Design', icon: LayoutDashboard },
+      { name: 'UI/UX Design', icon: Palette },
     ],
   },
   {
     title: 'Tools & Technologies',
     skills: [
-      'Supabase',
-      'SQL',
-      'GitHub',
-      'Vercel',
-      'Database Management',
+      { name: 'Supabase', icon: SiSupabase },
+      { name: 'SQL', icon: SiMysql },
+      { name: 'Git', icon: SiGit },
+      { name: 'GitHub', icon: SiGithub },
+      { name: 'Vercel', icon: SiVercel },
+      { name: 'Database Management', icon: Database },
     ],
   },
 ];
@@ -55,11 +79,16 @@ const Skills = () => (
           <h3>{group.title}</h3>
 
           <div className="skill-list">
-            {group.skills.map((skill) => (
-              <span className="skill-tag" key={skill}>
-                {skill}
-              </span>
-            ))}
+            {group.skills.map((skill) => {
+              const Icon = skill.icon;
+
+              return (
+                <div className="skill-item" key={skill.name}>
+                  <Icon className="skill-icon" />
+                  <span>{skill.name}</span>
+                </div>
+              );
+            })}
           </div>
         </div>
       ))}
