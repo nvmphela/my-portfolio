@@ -115,7 +115,7 @@ const Projects = () => (
               View Project ↗
             </a>
             <span className="project-pending-link">
-              Analysis & Design — Coming Soon
+              
             </span>
           </div>
         </div>
