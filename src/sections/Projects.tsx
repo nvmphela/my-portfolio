@@ -114,9 +114,9 @@ const Projects = () => (
             <a href="https://www.heritageailens.co.za/" target="_blank" rel="noreferrer" className="project-primary-link">
               View Project ↗
             </a>
-            <span className="project-pending-link">
-              
-            </span>
+            <a href="/documents/tshwane-heritage-analysis-and-design.pdf" target="_blank" rel="noreferrer" className="project-secondary-link">
+              Analysis & Design ↗
+            </a>
           </div>
         </div>
       </article>

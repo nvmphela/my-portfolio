@@ -11,19 +11,6 @@ const Education = () => (
     </div>
 
     <div className="education-grid">
-      <article className="education-card">
-        <div className="education-logo">
-          <img src={katlehongLogo} alt="Katlehong Secondary School logo" />
-        </div>
-
-        <div className="education-details">
-          <p className="education-period">NATIONAL QUALIFICATION</p>
-          <h3>National Senior Certificate</h3>
-          <p className="education-institution">
-            Katlehong Secondary School
-          </p>
-        </div>
-      </article>
 
       <article className="education-card">
         <div className="education-logo">
@@ -38,6 +25,20 @@ const Education = () => (
           </p>
           <p className="education-description">
             Expected completion: February 2027.
+          </p>
+        </div>
+      </article>
+      
+      <article className="education-card">
+        <div className="education-logo">
+          <img src={katlehongLogo} alt="Katlehong Secondary School logo" />
+        </div>
+
+        <div className="education-details">
+          <p className="education-period">NATIONAL QUALIFICATION</p>
+          <h3>National Senior Certificate</h3>
+          <p className="education-institution">
+            Katlehong Secondary School
           </p>
         </div>
       </article>
