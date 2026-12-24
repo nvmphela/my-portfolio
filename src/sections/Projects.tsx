@@ -1,3 +1,4 @@
+
 import eversteadDesktop from '../assets/everstead-dt.png';
 import eversteadPhone from '../assets/everstead-phn.jpeg';
 import tshwaneDesktop from '../assets/tshwane-dt.png';
@@ -41,11 +42,11 @@ const Projects = () => (
           <div className="project-role">
             <h4>My Role</h4>
             <p>
-                Sole Developer — responsible for requirements analysis,
-                system design, database integration, frontend development
-                and deployment.
+              Sole Developer — responsible for requirements analysis,
+              system design, database integration, frontend development
+              and deployment.
             </p>
-         </div>
+          </div>
 
           <div className="project-technologies">
             <span>Next.js</span>
@@ -96,12 +97,12 @@ const Projects = () => (
           <div className="project-role">
             <h4>My Role</h4>
             <p>
-                Frontend Developer & Systems Analyst — contributed to
-                interface development, requirements analysis and
-                translating project requirements into user-focused
-                functionality.
+              Frontend Developer & Business Analyst — contributed to
+              interface development, requirements analysis and
+              translating project requirements into user-focused
+              functionality.
             </p>
-         </div>
+          </div>
 
           <div className="project-technologies">
             <span>Next.js</span>
