@@ -17,8 +17,8 @@ function App() {
         <Hero />
         <About />
         <Skills />
-        <Certifications/>
         <Projects/>
+        <Certifications/>
         <Education/>
         <Contacts/>
       </main>

@@ -24,42 +24,37 @@ import {
 
 import './Skills.css';
 
-const skillGroups = [
+const skillOrbits = [
   {
-    title: 'Frontend Development',
+    className: 'orbit-one',
     skills: [
-      { name: 'React.js', icon: SiReact },
-      { name: 'Next.js', icon: SiNextdotjs },
-      { name: 'HTML', icon: SiHtml5 },
-      { name: 'CSS', icon: SiCss, },
+      { name: 'React.js', icon: SiReact, color: '#61DAFB' },
+      { name: 'JavaScript', icon: SiJavascript, color: '#F7DF1E' },
+      { name: 'HTML', icon: SiHtml5, color: '#E34F26' },
+      { name: 'CSS', icon: SiCss, color: '#1572B6' },
     ],
   },
   {
-    title: 'Programming Languages',
+    className: 'orbit-two',
     skills: [
-      { name: 'Java', icon: Coffee },
-      { name: 'JavaScript', icon: SiJavascript },
-      { name: 'TypeScript', icon: SiTypescript },
+      { name: 'Next.js', icon: SiNextdotjs, color: '#FFFFFF' },
+      { name: 'TypeScript', icon: SiTypescript, color: '#3178C6' },
+      { name: 'Java', icon: Coffee, color: '#E76F00' },
+      { name: 'Supabase', icon: SiSupabase, color: '#3ECF8E' },
+      { name: 'GitHub', icon: SiGithub, color: '#FFFFFF' },
     ],
   },
   {
-    title: 'Systems Analysis & Design',
+    className: 'orbit-three',
     skills: [
-      { name: 'Requirements Analysis', icon: FileSearch },
-      { name: 'Business Analysis', icon: Search },
-      { name: 'System Analysis', icon: Workflow },
-      { name: 'Software Design', icon: LayoutDashboard },
-      { name: 'UI/UX Design', icon: Palette },
-    ],
-  },
-  {
-    title: 'Tools & Technologies',
-    skills: [
-      { name: 'Supabase', icon: SiSupabase },
-      { name: 'SQL', icon: SiMysql },
-      { name: 'GitHub', icon: SiGithub },
-      { name: 'Vercel', icon: SiVercel },
-      { name: 'Database Management', icon: Database },
+      { name: 'Vercel', icon: SiVercel, color: '#FFFFFF' },
+      { name: 'SQL', icon: SiMysql, color: '#4479A1' },
+      { name: 'Requirements Analysis', icon: FileSearch, color: '#DCA7C4' },
+      { name: 'Business Analysis', icon: Search, color: '#DCA7C4' },
+      { name: 'Process Analysis', icon: Workflow, color: '#DCA7C4' },
+      { name: 'Software Design', icon: LayoutDashboard, color: '#DCA7C4' },
+      { name: 'UI/UX Design', icon: Palette, color: '#DCA7C4' },
+      { name: 'Database Management', icon: Database, color: '#DCA7C4' },
     ],
   },
 ];
@@ -71,23 +66,36 @@ const Skills = () => (
       <h2>Skills & <span>Expertise.</span></h2>
     </div>
 
-    <div className="skills-grid">
-      {skillGroups.map((group) => (
-        <div className="skill-card" key={group.title}>
-          <h3>{group.title}</h3>
+    <div className="skills-orbit">
+      <div className="orbit-center">
+        <span>MY</span>
+        <strong>SKILLS</strong>
+        <div className="center-line" />
+        <small>TECHNOLOGY · ANALYSIS · DESIGN</small>
+      </div>
 
-          <div className="skill-list">
-            {group.skills.map((skill) => {
-              const Icon = skill.icon;
+      {skillOrbits.map((orbit) => (
+        <div className={`orbit-ring ${orbit.className}`} key={orbit.className}>
+          {orbit.skills.map((skill, index) => {
+            const Icon = skill.icon;
 
-              return (
-                <div className="skill-item" key={skill.name}>
-                  <Icon className="skill-icon" />
-                  <span>{skill.name}</span>
+            return (
+              <div
+                className="orbit-icon"
+                key={skill.name}
+                style={{
+                  '--icon-index': index,
+                  '--icon-count': orbit.skills.length,
+                  '--icon-color': skill.color,
+                } as React.CSSProperties}
+              >
+                <div className="orbit-icon-inner">
+                  <Icon />
+                  <span className="orbit-tooltip">{skill.name}</span>
                 </div>
-              );
-            })}
-          </div>
+              </div>
+            );
+          })}
         </div>
       ))}
     </div>
