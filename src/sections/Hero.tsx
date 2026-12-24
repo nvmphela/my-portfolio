@@ -1,6 +1,5 @@
 
 import {
-  ArrowDown,
   ArrowUpRight,
   BarChart3,
   Code2,
@@ -78,10 +77,7 @@ const Hero = () => (
         </div>
       </div>
 
-      <a href="#about" className="hero-scroll reveal reveal-9">
-        <span className="scroll-icon"><ArrowDown size={15} /></span>
-        Scroll to explore
-      </a>
+      
     </div>
 
     <div className="hero-visual">
