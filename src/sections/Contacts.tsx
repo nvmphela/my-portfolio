@@ -1,5 +1,6 @@
 import { ArrowUpRight, Mail} from 'lucide-react';
 import './Contacts.css';
+import { FaLinkedinIn, FaGithub } from 'react-icons/fa';
 
 const Contact = () => (
   <section className="contact-section" id="contact">
@@ -12,8 +13,7 @@ const Contact = () => (
       </h2>
 
       <p className="contact-description">
-        I'm open to opportunities, collaborations and conversations
-        about frontend development, systems analysis and software design.
+        Open to opportunities and collaborations in software development.
       </p>
 
       <a
@@ -28,12 +28,22 @@ const Contact = () => (
       </a>
 
       <div className="contact-socials">
-        <a href="https://www.linkedin.com/in/vanessa-mphela-3a8b87379/" target="_blank" rel="noreferrer">
-            in <span>LinkedIn</span>
+        <a
+          href="https://www.linkedin.com/in/vanessa-mphela-3a8b87379/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          <FaLinkedinIn />
+          <span>LinkedIn</span>
         </a>
 
-        <a href="https://github.com/nvmphela" target="_blank" rel="noreferrer">
-            GH <span>GitHub</span>
+        <a
+          href="https://github.com/nvmphela"
+          target="_blank"
+          rel="noreferrer"
+        >
+          <FaGithub />
+          <span>GitHub</span>
         </a>
       </div>
     </div>
