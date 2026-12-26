@@ -3,6 +3,8 @@ import eversteadDesktop from '../assets/everstead-dt.png';
 import eversteadPhone from '../assets/everstead-phn.jpeg';
 import tshwaneDesktop from '../assets/tshwane-dt.png';
 import tshwanePhone from '../assets/tshwane-phn.jpeg';
+import salonDesktop from '../assets/salon-dt.png';
+import salonPhone from '../assets/salon-phn.jpeg';
 
 import './Projects.css';
 
@@ -117,6 +119,69 @@ const Projects = () => (
             </a>
             <a href="/documents/tshwane-heritage-analysis-and-design.pdf" target="_blank" rel="noreferrer" className="project-secondary-link">
               Analysis & Design ↗
+            </a>
+          </div>
+        </div>
+      </article>
+
+      {/* Beauty Studio */}
+      <article className="project-card">
+        <div className="project-visual">
+          <img
+            src={salonDesktop}
+            alt="Beauty Studio desktop website"
+            className="project-desktop"
+          />
+          <img
+            src={salonPhone}
+            alt="Beauty Studio mobile website"
+            className="project-phone"
+          />
+        </div>
+
+        <div className="project-info">
+          <p className="project-number">03 / PERSONAL PROJECT(IN PROGRESS)</p>
+          <h3>Beauty Studio</h3>
+
+          <p className="project-description">
+            A customizable salon website template designed for local township
+            salons looking to move their businesses online, replacing informal
+            WhatsApp-based booking and service enquiries with a more structured
+            digital presence.
+          </p>
+
+          <div className="project-role">
+            <h4>My Role</h4>
+            <p>
+              Sole Developer — responsible for concept development,
+              requirements analysis, UI/UX design, frontend development
+              and deployment.
+            </p>
+          </div>
+
+          <div className="project-technologies">
+            <span>Next.js</span>
+            <span>React.js</span>
+            <span>TypeScript</span>
+            <span>Tailwind CSS</span>
+          </div>
+
+          <div className="project-links">
+            <a
+              href="https://beauty-studio-kappa.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+              className="project-primary-link"
+            >
+              Live Project ↗
+            </a>
+            <a
+              href="https://github.com/nvmphela/beauty-studio"
+              target="_blank"
+              rel="noreferrer"
+              className="project-secondary-link"
+            >
+              GitHub ↗
             </a>
           </div>
         </div>
