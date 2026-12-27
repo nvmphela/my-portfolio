@@ -34,7 +34,7 @@ const certifications = [
     title: 'Introduction to Modern AI',
     provider: 'Cisco Networking Academy',
     year: '2026',
-    link: '/documents/certifications/cisco-modern-ai.pdf',
+    link: 'https://www.netacad.com/recognitions/verify/96dc12fd-183f-456e-9853-4a88ca0a5101',
     linkLabel: 'View Certificate',
   },
 ];
