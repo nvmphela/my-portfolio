@@ -1,8 +1,4 @@
 
-import courseraWordPress from '../assets/coursera-wordpress.png';
-import courseraExcel from '../assets/coursera-excel.png';
-import fnbFullstack from '../assets/fnb-fullstack.png';
-import ciscoModernAI from '../assets/cisco-modern-ai.png';
 import './Certifications.css';
 
 const certifications = [
@@ -10,29 +6,36 @@ const certifications = [
     title: 'Build a Free Website with WordPress',
     provider: 'Coursera',
     year: '2025',
-    image: courseraWordPress,
-    pdf: '/documents/certifications/coursera-wordpress.pdf',
+    link: 'https://coursera.org/verify/NBKKZY2EE0NU',
+    linkLabel: 'View Certificate',
+  },
+  {
+    title: 'Advanced Software Design',
+    provider: 'HardCoded',
+    year: '2026',
+    link: 'https://hardcoded.co.za/certificates/HC-2026-000041',
+    linkLabel: 'View Certificate',
   },
   {
     title: 'Excel',
     provider: 'Coursera',
     year: '2025',
-    image: courseraExcel,
-    pdf: '/documents/certifications/coursera-excel.pdf',
+    link: 'https://coursera.org/verify/KUCHLYKYDBBH',
+    linkLabel: 'View Certificate',
   },
   {
     title: 'Full Stack Development',
     provider: 'FNB App Academy',
     year: '2025',
-    image: fnbFullstack,
-    pdf: '/documents/certifications/fnb-fullstack.pdf',
+    link: '/documents/certifications/fnb-fullstack.pdf',
+    linkLabel: 'View Certificate',
   },
   {
     title: 'Introduction to Modern AI',
     provider: 'Cisco Networking Academy',
     year: '2026',
-    image: ciscoModernAI,
-    pdf: '/documents/certifications/cisco-modern-ai.pdf',
+    link: '/documents/certifications/cisco-modern-ai.pdf',
+    linkLabel: 'View Certificate',
   },
 ];
 
@@ -51,13 +54,7 @@ const Certifications = () => (
           className={`timeline-item ${index % 2 === 0 ? 'left' : 'right'}`}
           key={certification.title}
         >
-          <a
-            href={certification.pdf}
-            target="_blank"
-            rel="noreferrer"
-            className="timeline-content"
-            aria-label={`View ${certification.title} certificate`}
-          >
+          <div className="timeline-content">
             <div className="timeline-info">
               <p className="timeline-provider">
                 {certification.provider}
@@ -68,15 +65,17 @@ const Certifications = () => (
               <p className="timeline-year">
                 {certification.year}
               </p>
-            </div>
 
-            <div className="timeline-preview">
-              <img
-                src={certification.image}
-                alt={`${certification.title} certificate preview`}
-              />
+              <a
+                href={certification.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="timeline-link"
+              >
+                {certification.linkLabel} ↗
+              </a>
             </div>
-          </a>
+          </div>
 
           <div className="timeline-marker">
             {String(index + 1).padStart(2, '0')}
